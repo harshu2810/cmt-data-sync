@@ -17,6 +17,25 @@ team_configs = {
           "/eket/"
         ]
       }
+      lh_saptcc = {
+        sourcepath = "/prd/internal/minerva_migration_cit/prd_internal_minerva_migration_cit.db/prd_internal_tcc/"
+        targetpath = "/prd-lh1-spec-src/raw/cdp/prd/src/sap_tcc/lh_cdp_sap_tcc_raw_prd.db/"
+        taskenabled = true
+        include_paths = [
+          "/bseg/"
+          "/acdoca/"
+        ]
+      }
+      lh_saptcf = {
+        sourcepath = "/prd/internal/minerva_migration_cit/prd_internal_minerva_migration_cit.db/prd_internal_tcf/"
+        targetpath = "/prd-lh1-spec-src/raw/cdp/prd/src/sap_tcf/lh_cdp_sap_tcf_raw_prd.db/"
+        taskenabled = true
+        include_paths = [
+          "/crtx/"
+          "/lseg/"
+          "/cust/"
+        ]
+      }
     }
   }
   spec_cbi = {
