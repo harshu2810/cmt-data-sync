@@ -17,6 +17,14 @@ team_configs = {
           "/eket/"
         ]
       }
+      lh_saptch = {
+        sourcepath = "/prd/internal/minerva_migration_cit/prd_internal_minerva_migration_cit.db/prd_internal_tch/"
+        targetpath = "/prd-lh1-spec-src/raw/cdp/prd/src/sap_tch/lh_cdp_sap_tch_raw_prd.db/"
+        taskenabled = true
+        include_paths = [
+          "/lsbg/"
+        ]
+      }
     }
   }
   spec_cbi = {
